@@ -10,8 +10,6 @@ import { MonthOverview } from './components/monthOverview'
 import { TransactionTable } from './components/transactionTable';
 import { RewardsInfo } from './components/rewardsInfo';
 
-// Mock service functions
-
 function App() {
   const [transactions, setTransactions] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -115,7 +113,7 @@ function App() {
           <TransactionTable transactions={filteredTransactions} />
         </div>
 
-        {/* Rewrds Info */}
+        {/* Rewards Info */}
         <RewardsInfo totalPoints={totalPoints} />
       </main>
     </div>
